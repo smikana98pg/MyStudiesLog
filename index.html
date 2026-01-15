@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学習記録アプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+      <h1>学習内容</h1>
+        <input type="text" id="input-content">
+      <h1>学習時間</h1>
+      <input type="number" id="input-time">
+  
+      <h2>時間</h2>
+      <p>入力されている学習内容：<span id="disp-content"></span></p>
+      <p>入力されている時間：<span id="disp-time">0</span>時間</p>
+      <ul id="studies"></ul>
+      <button id="btn">登録</button>
+      <p id="err"></p>
+      <p id="sum">合計時間：<span>0</span>/1000(h)</p>
+    </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
